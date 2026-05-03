@@ -1,0 +1,22 @@
+.DS_Store
+**/.DS_Store
+
+# Build outputs
+build/
+build-*/
+out/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and local environment files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
