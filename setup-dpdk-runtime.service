@@ -1,0 +1,17 @@
+[Unit]
+Description=Set up DPDK runtime environment
+Documentation=file:/home/ddxxlao/dpdk-learn/setup-dpdk-runtime.sh
+DefaultDependencies=no
+After=local-fs.target systemd-modules-load.service systemd-udev-settle.service
+Before=network-pre.target network.target
+Wants=network-pre.target systemd-udev-settle.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/home/ddxxlao/dpdk-learn/setup-dpdk-runtime.sh
+WorkingDirectory=/home/ddxxlao/dpdk-learn
+TimeoutStartSec=90
+
+[Install]
+WantedBy=multi-user.target
