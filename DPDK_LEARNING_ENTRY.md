@@ -60,9 +60,10 @@
 
 阅读：
 
+0. `DPDK_STAGE0_CORE_CONCEPTS_CN.md`：阶段 0 中文教程，先把 Linux 环境、EAL、PMD、mbuf、mempool 串起来
 1. `sources/dpdk-26.03/doc/guides/linux_gsg/index.rst`
 2. `sources/dpdk-26.03/doc/guides/prog_guide/env_abstraction_layer.rst`
-3. `sources/dpdk-26.03/doc/guides/prog_guide/poll_mode_drv.rst`
+3. `sources/dpdk-26.03/doc/guides/prog_guide/ethdev/ethdev.rst`（DPDK 26.03 中 Poll Mode Driver 主章节在这里）
 4. `sources/dpdk-26.03/doc/guides/prog_guide/mbuf_lib.rst`
 5. `sources/dpdk-26.03/doc/guides/prog_guide/mempool_lib.rst`
 
